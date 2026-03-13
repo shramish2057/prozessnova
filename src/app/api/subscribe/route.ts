@@ -17,6 +17,8 @@ export async function POST(request: Request) {
     const { error: dbError } = await getSupabase().from("subscribers").insert([
       {
         email,
+        source_site: "website_de",
+        market_language: "de",
         created_at: new Date().toISOString(),
       },
     ]);

@@ -20,6 +20,8 @@ export async function POST(request: Request) {
         company,
         email,
         message,
+        source_site: "website_de",
+        market_language: "de",
         created_at: new Date().toISOString(),
       },
     ]);
